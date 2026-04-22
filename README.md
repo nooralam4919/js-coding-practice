@@ -1,9 +1,25 @@
-# js-hindi-youtube
-A code repo for javascript series at Chai aur code youtube channel
+# JavaScript Coding Practice
 
----
+This repository contains my JavaScript practice including:
 
-## Projects for practice
+- Fundamentals (variables, functions, loops)
+- DOM manipulation
+- ES6+ concepts
+- Data Structures & Algorithms
+- Mini projects
 
-All projects are available here in a special sandbox. All future projects will also be added on the same link.
-[Javascript Projects](https://stackblitz.com/edit/dom-project-chaiaurcode?file=index.html)
+## Folder Structure
+- 01_basics → Core JS concepts
+- 02_basics → Arrays & Objects
+- 03_basics → Functions & Scope
+- 04_control_flow → Conditions & Logic
+- 05_iterations → Loops
+- 06_dom → DOM manipulation
+- 07_projects → Practice projects
+- 08_events → Event handling
+- 09_advance_one → APIs & Promises
+- 10_classes_and_oop → OOP concepts
+- 11_fun_with_js → Advanced JS concepts
+
+## Goal
+To strengthen JavaScript and problem-solving skills for software engineering roles.
