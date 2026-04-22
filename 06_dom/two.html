@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM | Chai aur code</title>
+</head>
+<body style="background-color: #212121; color: #fff;">
+    <div id="weeks" class="parent">
+        <!-- this is a comment -->
+        <div class="day1">Monday</div>
+        <div class="day">Tuesday</div>
+        <div class="day">Wednesday</div>
+        <div class="day">Thursday</div>
+    </div>
+</body>
+<script>
+    const parent = document.querySelector('.parent')
+    // console.log(parent);
+    // console.log(parent.children);
+    // console.log(parent.children[1].innerHTML);
+
+    // for (let i = 0; i < parent.children.length; i++) {
+    //      console.log(parent.children[i].innerHTML);
+        
+    // }
+    parent.children[1].style.color = "orange"
+    // console.log(parent.firstElementChild);
+    // console.log(parent.lastElementChild);
+
+    const dayOne = document.querySelector('.day')
+    // console.log(dayOne);
+    // console.log(dayOne.parentElement);
+    // console.log(dayOne.nextElementSibling);
+
+    console.log("NODES: ", parent.childNodes);
+</script>
+</html>
+
+<!-- element.innerText     // visible text only
+     element.textContent   // all text (visible + hidden) 
+     element.innerHTM      // innerHTML (short note):
+Used to get or set the HTML inside an element. It includes tags and renders them. Fast for inserting HTML, but unsafe with untrusted data (can cause XSS).
+
+
+          ******
+
+        HTMLCollection vs NodeList (short):
+
+        HTMLCollection
+        Contains only HTML elements
+        Live (updates automatically when DOM changes)
+        Example: document.getElementsByClassName()
+        NodeList
+        Can contain all node types (elements, text, comments) 
+        Usually static (doesn’t auto-update)
+        Example: document.querySelectorAll()
+
+        Rule:
+        Use NodeList (querySelectorAll) in most cases; it’s more predictable.
+
+                       ******
+
+        Convert HTMLCollection to Array (short):
+
+        Array.from(collection)
+
+        Example:
+
+        const divs = document.getElementsByTagName("div");
+        const arr = Array.from(divs); 
+
+
+                              ****
+
+
+        You can’t directly add <li> inside a <div> meaningfully unless you wrap it in a <ul> or <ol> (that’s proper HTML structure).
+
+
+            const day1 = document.querySelector(".day1");
+
+            const ul = document.createElement("ul");
+            const li = document.createElement("li");
+
+            li.textContent = "New Item";
+
+            ul.appendChild(li);
+            day1.appendChild(ul);
+
+
+     -->
